@@ -16,13 +16,13 @@ This repository contains the implementations, test cases, and supporting resourc
 | # | Task | Required Technique | Function Signature |
 | :- | :--- | :--- | :--- |
 | 1 | **Coin Removal** | Greedy | `removeCoins(n: int, coins: char[]) -> (possible: bool, flips: int[])` |
-| 2 | **Domino Tiling** | Brute Force | `tileDominoes(n: int, missing1: (row, col), missing2: (row, col)) -> (possible: bool, dominoes: (row, col)[])` ($2 \le n \le 8$) |
+| 2 | **Domino Tiling** | Brute Force | `tileDominoes(n: int, missing1: (row, col), missing2: (row, col)) -> (possible: bool, dominoes: (row, col)[])` (`2 <= n <= 8`) |
 | 3 | **Security Switches** | Decrease and Conquer | `turnOffSwitches(n: int) -> (minMoves: int, toggles: int[])` |
 | 4 | **Point Coloring** | Iterative Improvement | `colorPoints(n: int, points: (x, y)[]) -> colors: char[]` |
-| 5 | **King Arthur's Round Table** | Dynamic Programming | `seatKnights(n: int, friends: bool[][]) -> seating: int[]` ($n > 2$) |
+| 5 | **King Arthur's Round Table** | Dynamic Programming | `seatKnights(n: int, friends: bool[][]) -> seating: int[]` (`n > 2`) |
 | 6 | **Killing Squares** | Dynamic Programming | `breakAllSquares(n: int) -> removedToothpicks: (row, col)[]` |
 | 7 | **Poisoned Wine** | Divide and Conquer | `designWineTests(testers: int) -> (possible: bool, schedule, decoder)` |
-| 8 | **Colored Tromino Tiling** | Divide and Conquer | `tileTromino(n: int, missingRow: int, missingCol: int) -> tiles: Tromino[]` ($2^n \times 2^n$, $n > 1$) |
+| 8 | **Colored Tromino Tiling** | Divide and Conquer | `tileTromino(n: int, missingRow: int, missingCol: int) -> tiles: Tromino[]` (board: `2^n x 2^n`, `n > 1`) |
 
 ---
 
